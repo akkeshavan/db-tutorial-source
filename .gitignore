@@ -1,0 +1,40 @@
+# Rust - build output
+/target/
+**/target/
+
+# Cargo lock file (uncomment for library crates; applications typically commit this)
+# Cargo.lock
+
+# Debug symbols
+*.pdb
+*.dSYM/
+
+# Rust analyzer / LSP
+rust-toolchain.toml.bak
+rust-project.json
+
+# rustfmt backup
+*.rs.bk
+
+# Coverage
+*.profraw
+*.profdata
+cobertura.xml
+tarpaulin-report.html
+/coverage/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
